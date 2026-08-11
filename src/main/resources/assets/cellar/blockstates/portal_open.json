@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "cellar:portal_open" },
+    "facing=south": { "model": "cellar:portal_open", "y": 180 },
+    "facing=west":  { "model": "cellar:portal_open", "y": 270 },
+    "facing=east":  { "model": "cellar:portal_open", "y": 90 }
+  }
+}

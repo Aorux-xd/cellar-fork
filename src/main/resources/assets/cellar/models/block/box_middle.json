@@ -1,0 +1,50 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"texture_size": [32, 32],
+	"textures": {
+		"1": "cellar:blocks/box_middle"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 2],
+			"to": [16, 17, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 7]},
+			"faces": {
+				"north": {"uv": [0, 0, 8, 8.5], "texture": "#1"},
+				"east": {"uv": [8, 0, 14, 8.5], "texture": "#1"},
+				"south": {"uv": [0, 0, 8, 8.5], "texture": "#1"},
+				"west": {"uv": [8, 0, 14, 8.5], "texture": "#1"},
+				"up": {"uv": [8, 14.5, 0, 8.5], "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [-1.25, 1, 0.75],
+			"scale": [0.31, 0.31, 0.31]
+		},
+		"thirdperson_lefthand": {
+			"translation": [-1.25, 1, 0.75],
+			"scale": [0.31, 0.31, 0.31]
+		},
+		"firstperson_righthand": {
+			"rotation": [1.51, 22.3, 0.87],
+			"translation": [6.25, -0.75, -9.25]
+		},
+		"firstperson_lefthand": {
+			"rotation": [1.51, 22.3, 0.87],
+			"translation": [6.25, -0.75, -9.25]
+		},
+		"ground": {
+			"translation": [0, 2, 0],
+			"scale": [0.45, 0.45, 0.45]
+		},
+		"gui": {
+			"rotation": [27, -48.5, 0],
+			"translation": [0, -0.25, 0],
+			"scale": [0.63, 0.63, 0.63]
+		}
+	}
+}

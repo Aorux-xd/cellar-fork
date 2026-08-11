@@ -1,0 +1,61 @@
+package com.console.cellar.init;
+
+import com.console.cellar.cellar;
+import com.console.cellar.items.itemBlock;
+import com.console.cellar.items.itemFullBlock;
+import java.util.ArrayList;
+import java.util.List;
+import net.minecraft.block.Block;
+import net.minecraft.block.SoundType;
+import net.minecraft.block.material.Material;
+import net.minecraft.util.math.AxisAlignedBB;
+
+public class MainBlocks {
+    public static List<Block> BLOCKS = new ArrayList<Block>();
+    public static final Block BIG_BRICKS = new itemFullBlock("big_bricks", Material.ROCK, cellar.TabBlocks, SoundType.STONE);
+    public static final Block FLOOR = new itemFullBlock("floor", Material.ROCK, cellar.TabBlocks, SoundType.STONE);
+    public static final Block BRICKS = new itemFullBlock("bricks", Material.ROCK, cellar.TabBlocks, SoundType.STONE);
+    public static final Block FUSE = new itemBlock("fuse", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setAIPathNode("WALKABLE").setCollisionEnabled(false).setBoundingBox(new AxisAlignedBB(0.125, 0.0, 0.125, 0.875, 0.3125, 0.875)).setTransparency("CUTOUT");
+    public static final Block TRASH1 = new itemBlock("trash1", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setBoundingBox(new AxisAlignedBB(-1.0, 0.0, 0.0, 1.0, 0.7, 1.0)).setTransparency("CUTOUT");
+    public static final Block CANDLE = new itemBlock("candle", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setAIPathNode("WALKABLE").setCollisionEnabled(false).setBoundingBox(new AxisAlignedBB(0.125, 0.0, 0.5625, 0.5, 0.8125, 0.9375)).setLightValue(8).setTransparency("CUTOUT");
+    public static final Block ASH_ICICLE1 = new itemBlock("ash_icicle1", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setCollisionEnabled(false).setTransparency("CUTOUT");
+    public static final Block ASH_ICICLE2 = new itemBlock("ash_icicle2", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setCollisionEnabled(false).setTransparency("CUTOUT");
+    public static final Block ASH_ICICLE3 = new itemBlock("ash_icicle3", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setCollisionEnabled(false).setTransparency("CUTOUT");
+    public static final Block CELLING = new itemFullBlock("celling", Material.ROCK, cellar.TabBlocks, SoundType.STONE);
+    public static final Block ASH = new itemFullBlock("ash", Material.ROCK, cellar.TabBlocks, SoundType.STONE);
+    public static final Block BARN_2x_DIRT = new itemBlock("barn_2x_dirt", Material.WOOD, cellar.TabModels, SoundType.WOOD).setRotationEnabled(true).setCollisionEnabled(false).setBoundingBox(new AxisAlignedBB(-1.0, 0.3125, 0.375, 1.125, 1.0, 0.625));
+    public static final Block BARN_2x_CLEAN = new itemBlock("barn_2x_clean", Material.WOOD, cellar.TabModels, SoundType.WOOD).setRotationEnabled(true).setCollisionEnabled(false).setBoundingBox(new AxisAlignedBB(-1.0, 0.3125, 0.375, 1.125, 1.0, 0.625));
+    public static final Block BARN_3x_DIRT = new itemBlock("barn_3x_dirt", Material.WOOD, cellar.TabModels, SoundType.WOOD).setRotationEnabled(true).setCollisionEnabled(false).setBoundingBox(new AxisAlignedBB(-1.0, 0.3125, 0.375, 2.0, 1.0, 0.625));
+    public static final Block BARN_3x_CLEAN = new itemBlock("barn_3x_clean", Material.WOOD, cellar.TabModels, SoundType.WOOD).setRotationEnabled(true).setCollisionEnabled(false).setBoundingBox(new AxisAlignedBB(-1.0, 0.3125, 0.375, 2.0, 1.0, 0.625));
+    public static final Block DOOR_ASH_REAL = new itemBlock("door_ash_real", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setTransparency("CUTOUT").setCollisionEnabled(true).setAIPathNode("BLOCKED").setBoundingBox(new AxisAlignedBB(0.0625, -1.0, 0.125, 0.9375, 1.375, 0.25));
+    public static final Block DOOR_ASH_MIMIC = new itemBlock("door_ash_mimic", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setTransparency("CUTOUT").setCollisionEnabled(true).setAIPathNode("BLOCKED").setBoundingBox(new AxisAlignedBB(0.0625, -1.0, 0.125, 0.9375, 1.375, 0.25));
+    public static final Block DOOR_ASH = new itemBlock("door_ash", Material.WOOD, cellar.TabModels, SoundType.WOOD).setRotationEnabled(true).setTransparency("CUTOUT").setCollisionEnabled(false).setAIPathNode("WALKABLE").setBoundingBox(new AxisAlignedBB(0.0, -1.0, 0.0, 1.0, 1.0, 1.0));
+    public static final Block BARREL = new itemBlock("barrel", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setBoundingBox(new AxisAlignedBB(0.125, 0.0, 0.125, 0.875, 1.0, 0.875));
+    public static final Block TUBE1 = new itemBlock("tube1", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setTransparency("CUTOUT").setBoundingBox(new AxisAlignedBB(0.1875, 0.1875, 0.0, 0.8125, 0.8125, 1.0));
+    public static final Block TUBE2 = new itemBlock("tube2", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setTransparency("CUTOUT").setBoundingBox(new AxisAlignedBB(0.1875, 0.1875, 0.0, 0.8125, 0.8125, 1.0));
+    public static final Block FLOOR_BRICKS1 = new itemBlock("floor_bricks1", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setAIPathNode("WALKABLE").setCollisionEnabled(false).setBoundingBox(new AxisAlignedBB(0.0, 0.0, 0.3125, 0.8125, 0.68, 1.0));
+    public static final Block FLOOR_BRICKS2 = new itemBlock("floor_bricks2", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setAIPathNode("WALKABLE").setCollisionEnabled(true).setBoundingBox(new AxisAlignedBB(-0.875, 0.0, 0.0, 0.875, 0.6875, 1.0));
+    public static final Block FLOOR_BRICKS3 = new itemBlock("floor_bricks3", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setAIPathNode("WALKABLE").setCollisionEnabled(false).setBoundingBox(new AxisAlignedBB(0.0, 0.0, 0.0, 1.0, 0.68, 1.0));
+    public static final Block TUBE_CORNER = new itemBlock("tube_corner", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setBoundingBox(new AxisAlignedBB(0.1875, 0.1875, 0.1875, 1.0, 0.8125, 1.0)).setTransparency("CUTOUT");
+    public static final Block FLOOR_ASH = new itemBlock("floor_ash", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setAIPathNode("WALKABLE").setCollisionEnabled(false).setTransparency("CUTOUT").setBoundingBox(new AxisAlignedBB(0.0, 0.0, 0.0, 1.0, 0.3, 1.0));
+    public static final Block TUBE3 = new itemBlock("tube3", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setAIPathNode("BLOCKED").setBoundingBox(new AxisAlignedBB(0.125, 0.0, 0.6875, 0.875, 1.0, 1.0));
+    public static final Block BOX_SMALL = new itemBlock("box_small", Material.WOOD, cellar.TabModels, SoundType.WOOD).setRotationEnabled(true).setAIPathNode("BLOCKED").setBoundingBox(new AxisAlignedBB(0.125, 0.0, 0.125, 0.875, 0.65, 0.875));
+    public static final Block BOX_BIG = new itemBlock("box_big", Material.WOOD, cellar.TabModels, SoundType.WOOD).setRotationEnabled(true).setAIPathNode("BLOCKED").setBoundingBox(new AxisAlignedBB(-0.5, 0.0, 0.0625, 1.5, 1.0, 0.9375));
+    public static final Block BOX_MIDDLE = new itemBlock("box_middle", Material.WOOD, cellar.TabModels, SoundType.WOOD).setRotationEnabled(true).setAIPathNode("BLOCKED").setBoundingBox(new AxisAlignedBB(0.0, 0.0, 0.125, 1.0, 1.0625, 0.875));
+    public static final Block METALRACK = new itemBlock("metalrack", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setAIPathNode("BLOCKED").setBoundingBox(new AxisAlignedBB(-1.0, 0.0, 0.0, 1.0, 0.8125, 1.0));
+    public static final Block TABLE = new itemBlock("table", Material.WOOD, cellar.TabModels, SoundType.WOOD).setRotationEnabled(true).setAIPathNode("BLOCKED").setBoundingBox(new AxisAlignedBB(-1.0, 0.0, 0.0, 1.0, 1.0, 1.0));
+    public static final Block KEY = new itemBlock("key", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setAIPathNode("WALKABLE").setBoundingBox(new AxisAlignedBB(0.0, 0.0, 0.0, 1.0, 0.3, 1.0)).setCollisionEnabled(false).setTransparency("CUTOUT");
+    public static final Block BODY_FLOOR = new itemBlock("body_floor", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setTransparency("CUTOUT").setBoundingBox(new AxisAlignedBB(-0.0625, -0.125, -0.3125, 1.0, 0.75, 0.6875)).setCollisionEnabled(false);
+    public static final Block BODY_FLOOR2 = new itemBlock("body_floor2", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setTransparency("CUTOUT").setBoundingBox(new AxisAlignedBB(0.0, -0.3125, 0.0, 1.0, 0.875, 1.0)).setCollisionEnabled(false);
+    public static final Block BODY_FLOOR3 = new itemBlock("body_floor3", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setTransparency("CUTOUT").setBoundingBox(new AxisAlignedBB(0.0625, 0.0, 0.0625, 0.9375, 0.5625, 0.9375)).setCollisionEnabled(false);
+    public static final Block BODY_CEILING = new itemBlock("body_ceiling", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setTransparency("CUTOUT").setBoundingBox(new AxisAlignedBB(0.125, 0.3125, 0.0, 0.9375, 1.5625, 0.875)).setCollisionEnabled(false);
+    public static final Block BODY_CEILING2 = new itemBlock("body_ceiling2", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setTransparency("CUTOUT").setBoundingBox(new AxisAlignedBB(0.1875, 0.1875, 0.0625, 1.0625, 1.1875, 0.8125)).setCollisionEnabled(false);
+    public static final Block BODY_CEILING3 = new itemBlock("body_ceiling3", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setTransparency("CUTOUT").setBoundingBox(new AxisAlignedBB(0.0, 0.125, -0.1875, 0.9375, 1.25, 0.8125)).setCollisionEnabled(false);
+    public static final Block BODY_WALL = new itemBlock("body_wall", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setTransparency("CUTOUT").setBoundingBox(new AxisAlignedBB(0.125, -0.1875, 0.25, 0.9375, 0.9375, 1.0)).setCollisionEnabled(false);
+    public static final Block BODY_WALL_2 = new itemBlock("body_wall_2", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setTransparency("CUTOUT").setBoundingBox(new AxisAlignedBB(0.0625, 0.25, 0.375, 0.9375, 1.4375, 1.125)).setCollisionEnabled(false);
+    public static final Block DOOR_ASH_BLOCKED = new itemBlock("door_ash_blocked", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setTransparency("CUTOUT").setBoundingBox(new AxisAlignedBB(0.0625, -1.0, 0.4375, 0.9375, 1.375, 0.5625));
+    public static final Block FENCE = new itemBlock("fence", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setTransparency("CUTOUT").setBoundingBox(new AxisAlignedBB(-1.0, -1.0, 0.4375, 2.0, 2.0, 0.5625));
+    public static final Block FENCE_OPEN = new itemBlock("fence_open", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setTransparency("CUTOUT").setBoundingBox(new AxisAlignedBB(-1.0, -1.0, 0.4375, 2.0, 2.0, 0.5625)).addHitbox(new AxisAlignedBB(-1.0, -1.0, 0.4375, 0.0, 2.0, 0.5625)).addHitbox(new AxisAlignedBB(1.0, -1.0, 0.4375, 2.0, 2.0, 0.5625)).addHitbox(new AxisAlignedBB(0.0, 1.0625, 0.4375, 1.0, 2.0, 0.5625));
+    public static final Block PORTAL = new itemBlock("portal", Material.ROCK, cellar.TabModels, SoundType.STONE).setRotationEnabled(true).setTransparency("CUTOUT").setCollisionEnabled(false);
+}
+

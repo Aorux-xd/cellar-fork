@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "cellar:body_wall" },
+    "facing=south": { "model": "cellar:body_wall", "y": 180 },
+    "facing=west":  { "model": "cellar:body_wall", "y": 270 },
+    "facing=east":  { "model": "cellar:body_wall", "y": 90 }
+  }
+}

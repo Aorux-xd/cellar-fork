@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "cellar:door_ash_real" },
+    "facing=south": { "model": "cellar:door_ash_real", "y": 180 },
+    "facing=west":  { "model": "cellar:door_ash_real", "y": 270 },
+    "facing=east":  { "model": "cellar:door_ash_real", "y": 90 }
+  }
+}

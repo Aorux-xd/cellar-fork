@@ -1,0 +1,62 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"1": "cellar:blocks/floor_bricks3",
+        "particle": "cellar:blocks/floor_bricks3"
+	},
+	"elements": [
+		{
+			"from": [9.61856, 0, 0.82195],
+			"to": [14.61856, 3, 10.82195],
+			"rotation": {"angle": 22.5, "axis": "y", "origin": [12.11856, 1.5, 5.82195]},
+			"faces": {
+				"north": {"uv": [5, 6, 10, 9], "texture": "#1"},
+				"east": {"uv": [5, 0, 15, 3], "texture": "#1"},
+				"south": {"uv": [5, 9, 10, 12], "texture": "#1"},
+				"west": {"uv": [5, 3, 15, 6], "texture": "#1"},
+				"up": {"uv": [5, 10, 0, 0], "texture": "#1"}
+			}
+		},
+		{
+			"from": [0.11856, 0, 8.32195],
+			"to": [10.11856, 3, 13.32195],
+			"rotation": {"angle": 45, "axis": "y", "origin": [5.11856, 1.5, 10.82195]},
+			"faces": {
+				"north": {"uv": [5, 0, 15, 3], "texture": "#1"},
+				"east": {"uv": [5, 9, 10, 12], "texture": "#1"},
+				"south": {"uv": [5, 3, 15, 6], "texture": "#1"},
+				"west": {"uv": [5, 6, 10, 9], "texture": "#1"},
+				"up": {"uv": [5, 10, 0, 0], "rotation": 270, "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [-1, 2, 0],
+			"scale": [0.26, 0.26, 0.26]
+		},
+		"thirdperson_lefthand": {
+			"translation": [-1, 2, 0],
+			"scale": [0.26, 0.26, 0.26]
+		},
+		"firstperson_righthand": {
+			"rotation": [-89.82, 50.17, 118.23],
+			"translation": [3.75, -0.5, -5.25]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-89.82, 50.17, 118.23],
+			"translation": [3.75, -0.5, -5.25]
+		},
+		"ground": {
+			"translation": [0, 2.25, 0],
+			"scale": [0.53, 0.53, 0.53]
+		},
+		"gui": {
+			"rotation": [-141.04, 48.86, 178.48],
+			"translation": [-0.5, 3.75, 0.5],
+			"scale": [0.86, 0.86, 0.86]
+		}
+	}
+}

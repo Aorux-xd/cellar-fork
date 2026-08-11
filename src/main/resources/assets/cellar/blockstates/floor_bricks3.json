@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "cellar:floor_bricks3" },
+    "facing=south": { "model": "cellar:floor_bricks3", "y": 180 },
+    "facing=west":  { "model": "cellar:floor_bricks3", "y": 270 },
+    "facing=east":  { "model": "cellar:floor_bricks3", "y": 90 }
+  }
+}

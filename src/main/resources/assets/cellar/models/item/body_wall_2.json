@@ -1,0 +1,199 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"texture_size": [64, 64],
+	"textures": {
+		"1": "cellar:blocks/zombie",
+		"particle": "cellar:blocks/zombie"
+	},
+	"elements": [
+		{
+			"name": "Body",
+			"from": [4, 10, 12],
+			"to": [12, 22, 16],
+			"rotation": {"angle": 45, "axis": "x", "origin": [8, 17, 14]},
+			"faces": {
+				"north": {"uv": [5, 5, 7, 8], "rotation": 180, "texture": "#1"},
+				"east": {"uv": [7, 5, 8, 8], "rotation": 180, "texture": "#1"},
+				"south": {"uv": [8, 5, 10, 8], "rotation": 180, "texture": "#1"},
+				"west": {"uv": [4, 5, 5, 8], "rotation": 180, "texture": "#1"},
+				"up": {"uv": [9, 4, 7, 5], "rotation": 180, "texture": "#1"},
+				"down": {"uv": [7, 5, 5, 4], "rotation": 180, "texture": "#1"}
+			}
+		},
+		{
+			"name": "Body",
+			"from": [3.75, 9.75, 11.75],
+			"to": [12.25, 22.25, 16.25],
+			"rotation": {"angle": 45, "axis": "x", "origin": [8, 17, 14]},
+			"faces": {
+				"north": {"uv": [5, 9, 7, 12], "rotation": 180, "texture": "#1"},
+				"east": {"uv": [7, 9, 8, 12], "rotation": 180, "texture": "#1"},
+				"south": {"uv": [8, 9, 10, 12], "rotation": 180, "texture": "#1"},
+				"west": {"uv": [4, 9, 5, 12], "rotation": 180, "texture": "#1"},
+				"up": {"uv": [9, 8, 7, 9], "rotation": 180, "texture": "#1"},
+				"down": {"uv": [7, 9, 5, 8], "rotation": 180, "texture": "#1"}
+			}
+		},
+		{
+			"name": "RightArm",
+			"from": [1, 2.16978, 9.68606],
+			"to": [4, 14.16978, 13.68606],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 13.16978, 11.68606]},
+			"faces": {
+				"north": {"uv": [12.75, 5, 13.5, 8], "texture": "#1"},
+				"east": {"uv": [11.75, 5, 12.75, 8], "texture": "#1"},
+				"south": {"uv": [11, 5, 11.75, 8], "texture": "#1"},
+				"west": {"uv": [10, 5, 11, 8], "texture": "#1"},
+				"up": {"uv": [11.75, 5, 11, 4], "rotation": 180, "texture": "#1"},
+				"down": {"uv": [12.5, 4, 11.75, 5], "rotation": 180, "texture": "#1"}
+			}
+		},
+		{
+			"name": "RightArm",
+			"from": [0.75, 1.91978, 9.43606],
+			"to": [4.25, 14.41978, 13.93606],
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 13.16978, 11.68606]},
+			"faces": {
+				"north": {"uv": [12.75, 9, 13.5, 12], "texture": "#1"},
+				"east": {"uv": [11.75, 9, 12.75, 12], "texture": "#1"},
+				"south": {"uv": [11, 9, 11.75, 12], "texture": "#1"},
+				"west": {"uv": [10, 9, 11, 12], "texture": "#1"},
+				"up": {"uv": [11.75, 9, 11, 8], "rotation": 180, "texture": "#1"},
+				"down": {"uv": [12.5, 8, 11.75, 9], "rotation": 180, "texture": "#1"}
+			}
+		},
+		{
+			"name": "Head",
+			"from": [4, 3.93769, 5.10049],
+			"to": [12, 11.93769, 13.10049],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 11.93769, 9.10049]},
+			"faces": {
+				"north": {"uv": [2, 2, 4, 4], "rotation": 180, "texture": "#1"},
+				"east": {"uv": [4, 2, 6, 4], "rotation": 180, "texture": "#1"},
+				"south": {"uv": [6, 2, 8, 4], "rotation": 180, "texture": "#1"},
+				"west": {"uv": [0, 2, 2, 4], "rotation": 180, "texture": "#1"},
+				"up": {"uv": [6, 0, 4, 2], "rotation": 180, "texture": "#1"},
+				"down": {"uv": [4, 2, 2, 0], "rotation": 180, "texture": "#1"}
+			}
+		},
+		{
+			"name": "Head",
+			"from": [3.5, 3.93769, 4.60049],
+			"to": [12.5, 12.93769, 13.60049],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 11.93769, 9.10049]},
+			"faces": {
+				"north": {"uv": [10, 2, 12, 4], "rotation": 180, "texture": "#1"},
+				"east": {"uv": [12, 2, 14, 4], "rotation": 180, "texture": "#1"},
+				"south": {"uv": [14, 2, 16, 4], "rotation": 180, "texture": "#1"},
+				"west": {"uv": [8, 2, 10, 4], "rotation": 180, "texture": "#1"},
+				"up": {"uv": [14, 0, 12, 2], "rotation": 180, "texture": "#1"},
+				"down": {"uv": [12, 2, 10, 0], "rotation": 180, "texture": "#1"}
+			}
+		},
+		{
+			"name": "LeftArm",
+			"from": [12, 2.16978, 8.78606],
+			"to": [15, 14.16978, 12.78606],
+			"rotation": {"angle": 0, "axis": "y", "origin": [12, 13.16978, 10.78606]},
+			"faces": {
+				"north": {"uv": [10.75, 13, 11.5, 16], "texture": "#1"},
+				"east": {"uv": [9.75, 13, 10.75, 16], "texture": "#1"},
+				"south": {"uv": [9, 13, 9.75, 16], "texture": "#1"},
+				"west": {"uv": [8, 13, 9, 16], "texture": "#1"},
+				"up": {"uv": [9.75, 13, 9, 12], "rotation": 180, "texture": "#1"},
+				"down": {"uv": [10.5, 12, 9.75, 13], "rotation": 180, "texture": "#1"}
+			}
+		},
+		{
+			"name": "LeftArm",
+			"from": [11.75, 1.91978, 8.53606],
+			"to": [15.25, 14.41978, 13.03606],
+			"rotation": {"angle": 0, "axis": "y", "origin": [12, 13.16978, 10.78606]},
+			"faces": {
+				"north": {"uv": [14.75, 13, 15.5, 16], "texture": "#1"},
+				"east": {"uv": [13.75, 13, 14.75, 16], "texture": "#1"},
+				"south": {"uv": [13, 13, 13.75, 16], "texture": "#1"},
+				"west": {"uv": [12, 13, 13, 16], "texture": "#1"},
+				"up": {"uv": [13.75, 13, 13, 12], "rotation": 180, "texture": "#1"},
+				"down": {"uv": [14.5, 12, 13.75, 13], "rotation": 180, "texture": "#1"}
+			}
+		},
+		{
+			"from": [0, 14.575, 15.875],
+			"to": [16, 25.575, 15.875],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 20.075, 15.875]},
+			"faces": {
+				"north": {"uv": [0, 13.25, 4, 16], "rotation": 180, "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"thirdperson_lefthand": {
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"firstperson_righthand": {
+			"rotation": [-180, 56, -180],
+			"translation": [17.25, -6.75, -12.25]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-180, 56, -180],
+			"translation": [17.25, -6.75, -12.25]
+		},
+		"ground": {
+			"translation": [0, 1, 0],
+			"scale": [0.44, 0.44, 0.44]
+		},
+		"gui": {
+			"rotation": [-180, 23.25, -180],
+			"translation": [-0.5, -2.5, 0],
+			"scale": [0.67, 0.67, 0.67]
+		}
+	},
+	"groups": [
+		{
+			"name": "STEVE",
+			"origin": [8, 0, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [
+				{
+					"name": "Body",
+					"origin": [8, 12, 8],
+					"scope": 0,
+					"color": 1,
+					"children": [
+						0,
+						1,
+						{
+							"name": "RightArm",
+							"origin": [13, 21, 8],
+							"scope": 0,
+							"color": 2,
+							"children": [2, 3]
+						},
+						{
+							"name": "Head",
+							"origin": [8, 24, 8],
+							"scope": 0,
+							"color": 3,
+							"children": [4, 5]
+						},
+						{
+							"name": "LeftArm",
+							"origin": [3, 21, 8],
+							"scope": 0,
+							"color": 4,
+							"children": [6, 7]
+						}
+					]
+				}
+			]
+		},
+		8
+	]
+}

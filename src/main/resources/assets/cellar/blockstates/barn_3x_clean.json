@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "cellar:barn_3x_clean" },
+    "facing=south": { "model": "cellar:barn_3x_clean", "y": 180 },
+    "facing=west":  { "model": "cellar:barn_3x_clean", "y": 270 },
+    "facing=east":  { "model": "cellar:barn_3x_clean", "y": 90 }
+  }
+}

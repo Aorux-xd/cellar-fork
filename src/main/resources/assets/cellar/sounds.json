@@ -1,0 +1,56 @@
+{
+  "button": {
+    "category": "master",
+    "sounds": [
+      {
+        "name": "cellar:button",
+        "stream": false
+      }
+    ]
+  },
+  "ost_maintheme": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "cellar:ost_maintheme",
+        "stream": true
+      }
+    ]
+  },
+  "ost_youlldie": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "cellar:ost_youlldie",
+        "stream": true
+      }
+    ]
+  },
+  "ost_memory": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "cellar:ost_memory",
+        "stream": true
+      }
+    ]
+  },
+  "ost_killyousoon": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "cellar:ost_killyousoon",
+        "stream": true
+      }
+    ]
+  },
+  "ost_comecloser": {
+    "category": "music",
+    "sounds": [
+      {
+        "name": "cellar:ost_comecloser",
+        "stream": true
+      }
+    ]
+  }
+}

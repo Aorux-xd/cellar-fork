@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "cellar:ash_icicle2" },
+    "facing=south": { "model": "cellar:ash_icicle2", "y": 180 },
+    "facing=west":  { "model": "cellar:ash_icicle2", "y": 270 },
+    "facing=east":  { "model": "cellar:ash_icicle2", "y": 90 }
+  }
+}

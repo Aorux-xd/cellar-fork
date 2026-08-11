@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.console.cellar.mixins",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "mixins.cellar.refmap.json",
+  "mixins": [
+    "MixinEntityPlayer",
+    "MixinPlayerList"
+  ],
+  "client": [
+    "MixinEntityPlayerSP",
+    "MixinMinecraft",
+    "MixinF3"
+  ],
+  "server": [
+  ]
+}

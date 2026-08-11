@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "cellar:fence" },
+    "facing=south": { "model": "cellar:fence", "y": 180 },
+    "facing=west":  { "model": "cellar:fence", "y": 270 },
+    "facing=east":  { "model": "cellar:fence", "y": 90 }
+  }
+}

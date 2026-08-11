@@ -1,0 +1,48 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"texture_size": [32, 32],
+	"textures": {
+		"1": "cellar:blocks/barrel",
+        "particle": "cellar:blocks/barrel"
+	},
+	"elements": [
+		{
+			"from": [2, 0, 2],
+			"to": [14, 16, 14],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 6, 8], "texture": "#1"},
+				"east": {"uv": [6, 0, 0, 8], "texture": "#1"},
+				"south": {"uv": [0, 0, 6, 8], "texture": "#1"},
+				"west": {"uv": [6, 0, 0, 8], "texture": "#1"},
+				"up": {"uv": [12, 6, 6, 0], "texture": "#1"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"scale": [0.19, 0.19, 0.19]
+		},
+		"thirdperson_lefthand": {
+			"scale": [0.19, 0.19, 0.19]
+		},
+		"firstperson_righthand": {
+			"rotation": [19.93, 17.9, 2.27],
+			"translation": [14.25, -7.25, -15]
+		},
+		"firstperson_lefthand": {
+			"rotation": [19.93, 17.9, 2.27],
+			"translation": [14.25, -7.25, -15]
+		},
+		"ground": {
+			"translation": [0, 2.25, 0],
+			"scale": [0.3, 0.3, 0.3]
+		},
+		"gui": {
+			"rotation": [26.03, 27.41, -7.84],
+			"scale": [0.72, 0.72, 0.72]
+		}
+	}
+}

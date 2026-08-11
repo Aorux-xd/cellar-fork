@@ -1,0 +1,16 @@
+[
+{
+  "modid": "cellar",
+  "name": "CELLAR Fork by HELOUNN",
+  "description": "Static, self-contained rebuild of Cellar. Merges the original Cellar and World Launcher mods into a single mod: no runtime file unpacking, everything ships pre-installed.",
+  "version": "2.0",
+  "mcversion": "1.12.2",
+  "url": "https://www.youtube.com/@console.team-offical",
+  "updateUrl": "",
+  "authorList": ["HELOUNN", "/console'team"],
+  "credits": "Original Cellar mod by /console'team. World Launcher by Neiron111 (credits to MrKoteich). Fork merged and rebuilt as a single static mod by HELOUNN.",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": ["mclib@[2.4.2,)"]
+}
+]

@@ -1,0 +1,23 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [128, 128],
+	"textures": {
+		"1": "cellar:blocks/portal",
+		"particle": "cellar:blocks/portal"
+	},
+	"elements": [
+		{
+			"from": [31.45, -16, 15.8],
+			"to": [-15.55, 32, 15.9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [47.45, 0, -16.2]},
+			"faces": {
+				"east": {"uv": [6, 0, 10, 6], "texture": "#1"},
+				"south": {"uv": [0, 6, 6, 12], "texture": "#1"},
+				"west": {"uv": [6, 6, 10, 12], "texture": "#1"},
+				"up": {"uv": [16, 4, 10, 0], "texture": "#1"},
+				"down": {"uv": [16, 4, 10, 8], "texture": "#1"}
+			}
+		}
+	]
+}

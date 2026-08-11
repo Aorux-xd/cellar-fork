@@ -1,0 +1,55 @@
+worldlauncher.config.title=World Launcher
+
+worldlauncher.config.custom_map.title=Вкл/выкл кастомный мир
+worldlauncher.config.custom_map.tooltip=Только для одиночных режимов
+worldlauncher.config.custom_map.custom_map=Кастомный мир
+worldlauncher.config.comments.custom_map.custom_map=!!!
+
+worldlauncher.config.button_update.title=Кнопка чтобы обновить настройки окна
+worldlauncher.config.button_update.tooltip=Обновится текст и иконка
+worldlauncher.config.button_update.button_update=Обновить окно
+
+worldlauncher.config.window_name.title=Настройка текста окна
+worldlauncher.config.window_name.tooltip=Киллер фича
+worldlauncher.config.window_name.window_name=Введите текст
+worldlauncher.config.comments.window_name.window_name=замысловатый
+
+worldlauncher.config.load.title=Вкл/выкл своя загрузка.
+worldlauncher.config.load.tooltip=Лого console` берется из конфига.
+worldlauncher.config.load.load=Загрузка
+worldlauncher.config.comments.load.load=?
+
+worldlauncher.config.custom_icon.title=Вкл/выкл кастомная иконка окна
+worldlauncher.config.custom_icon.tooltip=Тут нужны 2 одинаковых иконки из-за крутого майнкрафта. В 16x16 и в 32x32.
+worldlauncher.config.custom_icon.custom_icon=Кастомная иконка
+worldlauncher.config.comments.custom_icon.custom_icon=типа да
+
+worldlauncher.config.path.title=Путь к иконке 16x16
+worldlauncher.config.path.tooltip=Тут нужны 2 одинаковых иконки из-за крутого майнкрафта. В 16x16 и в 32x32.
+worldlauncher.config.path.path=Путь к иконке
+worldlauncher.config.comments.path.path=Пример: config/icon.png. Формат 16x16
+
+worldlauncher.config.path32.title=Путь к иконке 32x32
+worldlauncher.config.path32.tooltip=Тут нужны 2 одинаковых иконки из-за крутого майнкрафта. В 16x16 и в 32x32.
+worldlauncher.config.path32.path32=Путь к иконке
+worldlauncher.config.comments.path32.path32=Пример: config/icon32.png. Формат 32x32
+
+worldlauncher.config.map.title=Настройка карты
+worldlauncher.config.map.tooltip=:>
+worldlauncher.config.map.map_id=Идентификатор мира
+worldlauncher.config.comments.map.map_id=Id мира и название его файла должны совпадать!
+
+worldlauncher.config.pause_menu.title=Вкл/выкл кастомное меню
+worldlauncher.config.pause_menu.tooltip=Вот так вот
+worldlauncher.config.pause_menu.has_custom_menu=Кастомное меню
+worldlauncher.config.comments.pause_menu.has_custom_menu=42
+
+worldlauncher.config.script_name.title=Настройка скрипта на меню
+worldlauncher.config.script_name.tooltip=Мухтар ебет татар
+worldlauncher.config.script_name.script_name=Название скрипта
+worldlauncher.config.comments.script_name.script_name=Пример: example.js или file/example.js
+
+worldlauncher.config.hidespectators.title=Скрывать игроков в Спектаторе
+worldlauncher.config.hidespectators.tooltip=Замена одноименного мода
+worldlauncher.config.hidespectators.hidespectators=Отключить рендер игроков
+worldlauncher.config.comments.hidespectators.hidespectators=В режиме наблюдателя головы игроки не будут видны
